@@ -1,0 +1,28 @@
+# Secretos: nunca al repo
+.env
+*.env
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Fallas y respuestas del simulador: van al repo privado
+faults/
+simulador/
+respuestas/
+*.enc
+
+# Datos de los contenedores
+data/
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
