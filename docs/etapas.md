@@ -21,7 +21,7 @@ Plan de trabajo de noc-incident-lab, armado a partir del documento de diseño. C
 - [x] Carpeta `noc-incident-lab` con la estructura base
 - [x] `.gitignore` que excluye `.env`, claves y el código de las fallas
 - [x] `.env.example` con las variables necesarias (sin valores reales)
-- [ ] Repositorio `noc-incident-lab` creado en GitHub y primer push
+- [x] Repositorio `noc-incident-lab` creado en GitHub y primer push
 - [ ] Crear el repo privado aparte para las fallas y el simulador (`noc-incident-lab-private`)
 - [ ] Inventario de lo que ya corre en la Pi (Grafana, Portainer, bot de Telegram): versiones, puertos y volúmenes
 
